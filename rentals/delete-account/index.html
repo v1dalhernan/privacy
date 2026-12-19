@@ -1,0 +1,270 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Rentals &mdash; Delete your account &mdash; Threedors</title>
+  <meta name="description" content="How to delete your Rentals (Alquileres) account and cloud backups.">
+  <meta http-equiv="Cache-Control" content="no-cache, no-store, must-revalidate">
+  <meta http-equiv="Pragma" content="no-cache">
+  <meta http-equiv="Expires" content="0">
+  <link rel="icon" type="image/png" href="/assets/rentals-icon.png">
+  <style>
+    :root {
+      --bg: #ffffff;
+      --text: #171717;
+      --text-muted: #737373;
+      --border: #e5e5e5;
+      --surface: #fafafa;
+      --link: #0969da;
+      --link-hover: #0550ae;
+    }
+
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #121212;
+        --text: #ededed;
+        --text-muted: #a1a1a1;
+        --border: #262626;
+        --surface: #1a1a1a;
+        --link: #58a6ff;
+        --link-hover: #79c0ff;
+      }
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      background-color: var(--bg);
+      color: var(--text);
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif;
+      font-size: 16px;
+      line-height: 1.65;
+      -webkit-font-smoothing: antialiased;
+      padding: 0 20px;
+    }
+
+    .container {
+      max-width: 680px;
+      margin: 0 auto;
+      padding: 56px 0 80px;
+    }
+
+    header {
+      margin-bottom: 32px;
+      padding-bottom: 24px;
+      border-bottom: 1px solid var(--border);
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+    }
+
+    .brand {
+      font-size: 1.1rem;
+      font-weight: 700;
+      letter-spacing: -0.02em;
+      color: var(--text);
+      text-decoration: none;
+    }
+
+    .brand span {
+      font-weight: 400;
+      color: var(--text-muted);
+      margin-left: 6px;
+    }
+
+    .contact-link {
+      font-size: 0.9rem;
+      color: var(--text-muted);
+      text-decoration: none;
+    }
+
+    .contact-link:hover {
+      color: var(--text);
+      text-decoration: underline;
+    }
+
+    .breadcrumb {
+      margin-bottom: 28px;
+    }
+
+    .breadcrumb a {
+      font-size: 0.9rem;
+      color: var(--text-muted);
+      text-decoration: none;
+    }
+
+    .breadcrumb a:hover {
+      color: var(--text);
+      text-decoration: underline;
+    }
+
+    .app-hero {
+      display: flex;
+      align-items: center;
+      gap: 18px;
+      padding: 20px;
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      background: var(--surface);
+      margin-bottom: 36px;
+    }
+
+    .app-icon {
+      width: 56px;
+      height: 56px;
+      border-radius: 12px;
+      object-fit: cover;
+      flex-shrink: 0;
+      border: 1px solid rgba(0, 0, 0, 0.08);
+      background: #000000;
+    }
+
+    .app-hero h1 {
+      font-size: 1.35rem;
+      font-weight: 700;
+      letter-spacing: -0.02em;
+      line-height: 1.25;
+      margin-bottom: 4px;
+    }
+
+    .app-meta {
+      font-size: 0.88rem;
+      color: var(--text-muted);
+    }
+
+    .callout-box {
+      font-size: 0.98rem;
+      color: var(--text-muted);
+      padding: 18px 20px;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      margin-bottom: 36px;
+    }
+
+    .callout-box strong {
+      color: var(--text);
+    }
+
+    .policy-section {
+      border-top: 1px solid var(--border);
+      padding-top: 28px;
+      margin-bottom: 32px;
+    }
+
+    .policy-section h2 {
+      font-size: 1.18rem;
+      font-weight: 600;
+      letter-spacing: -0.01em;
+      margin-bottom: 12px;
+      color: var(--text);
+    }
+
+    .policy-section p {
+      font-size: 0.95rem;
+      color: var(--text-muted);
+      margin-bottom: 14px;
+    }
+
+    .policy-section p strong,
+    .policy-section li strong {
+      color: var(--text);
+    }
+
+    .policy-section ul {
+      padding-left: 20px;
+      margin-bottom: 16px;
+    }
+
+    .policy-section li {
+      font-size: 0.95rem;
+      color: var(--text-muted);
+      margin-bottom: 8px;
+    }
+
+    a.inline-link {
+      color: var(--link);
+      text-decoration: underline;
+    }
+
+    a.inline-link:hover {
+      color: var(--link-hover);
+    }
+
+    footer {
+      border-top: 1px solid var(--border);
+      padding-top: 24px;
+      font-size: 0.85rem;
+      color: var(--text-muted);
+      display: flex;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 12px;
+      margin-top: 56px;
+    }
+
+    footer a {
+      color: var(--text-muted);
+      text-decoration: underline;
+    }
+
+    footer a:hover {
+      color: var(--text);
+    }
+    .lang-switch { font-size: 0.9rem; margin-bottom: 24px; color: var(--text-muted); }
+    .lang-switch a { color: var(--link); }
+    code { font-size: 0.88em; background: var(--surface); border: 1px solid var(--border); border-radius: 4px; padding: 0 4px; }
+  </style>
+</head>
+<body>
+
+  <div class="container">
+    <header>
+      <a href="/" class="brand">threedors<span>/ privacy</span></a>
+      <a href="mailto:support@threedors.com" class="contact-link">support@threedors.com</a>
+    </header>
+
+    <div class="breadcrumb">
+      <a href="/">&larr; Back to all apps</a>
+    </div>
+
+    <main>
+      <div class="app-hero">
+        <img src="/assets/rentals-icon.png" alt="Rentals app icon" class="app-icon">
+        <div>
+          <h1>Alquileres &middot; Rentals</h1>
+          <div class="app-meta">Borrar la cuenta &bull; Actualizado el 6 de diciembre de 2026<br>Delete your account &bull; Last updated December 6, 2026</div>
+        </div>
+      </div>
+      <p class="lang-switch">Español &middot; <a href="#en">English</a></p>
+<div id="es"></div>
+<div class="callout-box"><p>Puedes borrar tu cuenta y tus respaldos en la nube cuando quieras.</p></div>
+<section class="policy-section">
+<p><strong>Desde la app:</strong> Más → Cuenta → Borrar cuenta. Se borran al instante tu cuenta y todos tus respaldos en la nube.</p>
+<p><strong>Sin la app:</strong> escribe a <strong><a href="mailto:hello@threedors.com" class="inline-link">hello@threedors.com</a></strong> desde el correo de tu cuenta, con el asunto "Borrar mi cuenta". La borramos, con tus respaldos, en un máximo de 30 días y te avisamos.</p>
+<p>Qué se borra: la cuenta (correo e identificador) y los respaldos cifrados. Qué no: los datos que siguen en tu teléfono (se borran al desinstalar la app) y el historial de compras de Google Play o del App Store, que guarda la tienda. Si tienes Premium, cancela la suscripción en la tienda: borrar la cuenta no la cancela.</p>
+</section>
+      <p class="lang-switch" style="margin-top:56px"><a href="#es">Español</a> &middot; English</p>
+<div id="en"></div>
+<div class="callout-box"><p>You can delete your account and your cloud backups anytime.</p></div>
+<section class="policy-section">
+<p><strong>From the app:</strong> More → Account → Delete account. Your account and all your cloud backups are deleted right away.</p>
+<p><strong>Without the app:</strong> write to <strong><a href="mailto:hello@threedors.com" class="inline-link">hello@threedors.com</a></strong> from your account's email, with the subject "Delete my account". We delete it, with your backups, within 30 days and let you know.</p>
+<p>What's deleted: the account (email and identifier) and the encrypted backups. What isn't: the data still on your phone (deleted when you uninstall the app) and the purchase history kept by Google Play or the App Store. If you have Premium, cancel the subscription in the store: deleting the account doesn't cancel it.</p>
+</section>
+      <p class="lang-switch" style="margin-top:40px"><a href="/rentals/">Política de privacidad &middot; Privacy Policy</a> &middot; <a href="/rentals/terms/">Términos &middot; Terms</a> &middot; <a href="/rentals/delete-account/">Borrar la cuenta &middot; Delete account</a></p>
+    </main>
+
+    <footer>
+      <span>&copy; 2026 JhovTech / Threedors.</span>
+      <span>Direct inquiries: <a href="mailto:support@threedors.com">support@threedors.com</a></span>
+    </footer>
+  </div>
+
+</body>
+</html>
